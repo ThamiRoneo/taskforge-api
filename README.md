@@ -2,6 +2,8 @@
 
 Backend REST API for a task management application, built with Node.js and Express.
 
+**Why I built this:** A Melsoft Academy backend project to practice real API fundamentals — clean CRUD design, async request flows, centralized error handling, and file-backed persistence — before moving into larger full-stack systems.
+
 ## Tech Stack
 
 - Node.js
